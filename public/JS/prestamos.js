@@ -121,6 +121,20 @@ formularioCliente.addEventListener("submit", function(event) {
     // MOSTRAR EL RESULTADO
     resultado.style.display = "block";
 
+    // LIMPIAR LOS ESTILOS ANTERIORES
+    resultado.classList.remove("aprobado", "rechazado");
+
+    // ASIGNAR EL COLOR SEGUN EL ESTADO DEL PRESTAMO
+    if (promedio > 3000000) {
+
+        resultado.classList.add("aprobado");
+
+    } else if (promedio < 3000000) {
+
+        resultado.classList.add("rechazado");
+
+    }
+
     promedioTexto.innerText =
         "Promedio salarial: " +
         promedio.toLocaleString("es-CO", {

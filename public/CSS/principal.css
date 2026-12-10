@@ -7,7 +7,13 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #101713;
+
+    background-image: url("../imagenes/fondobilletes.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
     min-height: 100vh;
     color: white;
 }
@@ -237,6 +243,24 @@ body {
     color: #dce8df;
     margin-top: 10px;
 }
+/*--------------------------*/
+
+/* PRESTAMO APROBADO */
+.resultado.aprobado {
+    background-color: rgba(40, 189, 117, 0.12);
+    border: 2px solid #28bd75;
+}
+
+/* PRESTAMO RECHAZADO */
+.resultado.rechazado {
+    background-color: rgba(255, 60, 60, 0.12);
+    border: 2px solid #ff4545;
+}
+
+.resultado.rechazado h3 {
+    color: #ff6666;
+}
+
 
 /* RESPONSIVE */
 @media (max-width: 700px) {

@@ -28,15 +28,22 @@ body {
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
 }
 
-/* PANEL INFORMATIVO */
+/* PANEL INFORMATIVO CON IMAGEN */
 .panel-informativo {
     width: 50%;
-    padding: 55px 40px;
-    background: linear-gradient(145deg, #164d37, #102b20);
-    color: white;
+    overflow: hidden;
+    background-color: #102b20;
     display: flex;
-    flex-direction: column;
     justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+.panel-informativo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 .panel-informativo h1 {
