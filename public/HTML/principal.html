@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quienes Somos</title>
+
+    <link rel="stylesheet" href="../CSS/principal.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
+        <h1>GOTAGOTA</h1>
+
+        <p>Sistema de gestión de préstamos</p>
+
+    </header>
+
+    <!-- NAVEGACION PRINCIPAL -->
+    <nav class="navegacion">
+        <button class="btn-tab activo" data-tab="quienesSomos">QUIÉNES SOMOS</button>
+
+        <button class="btn-tab" data-tab="registroClientes">REGISTRO DE CLIENTES</button>
+
+        <button class="btn-tab" id="btnCerrarSesion">CERRAR SESIÓN</button>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- PRIMERA PESTAÑA: QUIENES SOMOS -->
+        <section id="quienesSomos" class="seccion-tab activa">
+
+            <h2>¿Quiénes somos?</h2>
+
+            <p class="introduccion">
+                En GOTAGOTA trabajamos para brindar oportunidades
+                financieras a nuestros clientes, ofreciendo soluciones
+                de préstamo ágiles y confiables.
+            </p>
+
+            <div class="contenedor-mision-vision">
+
+                <article class="tarjeta">
+
+                    <h3>Nuestra misión</h3>
+
+                    <p>
+                        Facilitar el acceso a oportunidades de financiación
+                        mediante soluciones ágiles, responsables y confiables,
+                        contribuyendo al bienestar y desarrollo económico
+                        de nuestros clientes.
+                    </p>
+
+                </article>
+
+                <article class="tarjeta">
+
+                    <h3>Nuestra visión</h3>
+
+                    <p>
+                        Ser una empresa reconocida por ofrecer soluciones
+                        financieras innovadoras, accesibles y confiables,
+                        generando oportunidades para mejorar la calidad
+                        de vida de nuestros clientes.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <div class="contenedor-video">
+
+                <h3>Conoce más sobre nosotros</h3>
+
+                <p>
+                    Descubre nuestra empresa y conoce nuestra propuesta
+                    de servicio.
+                </p>
+
+                <a href="https://www.youtube.com/" target="_blank" class="btn-video">VER VIDEO CORPORATIVO</a>
+
+            </div>
+
+        </section>
+
+        <!-- SEGUNDA PESTAÑA: REGISTRO DE CLIENTES -->
+        <section id="registroClientes" class="seccion-tab">
+
+            <h2>Registro de clientes</h2>
+
+            <p class="introduccion">
+                Registra los datos personales y salariales del cliente
+                para evaluar su solicitud de préstamo.
+            </p>
+
+            <form id="formCliente">
+
+                <div class="grupo-campo">
+
+                    <label for="nombre">Primer nombre</label>
+
+                    <input type="text" id="nombre" placeholder="Ingresa el primer nombre" required>
+
+                </div>
+
+                <div class="grupo-campo">
+
+                    <label for="fechaNacimiento">Fecha de nacimiento</label>
+                    <input type="date" id="fechaNacimiento" required>
+
+                </div>
+
+                <div class="grupo-campo">
+
+                    <label for="profesion">Profesión</label>
+                    <input type="text" id="profesion" placeholder="Ingresa la profesión" required>
+
+                </div>
+
+                <h3 class="titulo-salarios">Últimos tres salarios</h3>
+
+                <div class="grupo-campo">
+
+                    <label for="salario1">Primer salario (COP)</label>
+                    <input type="number" id="salario1" placeholder="Ejemplo: 3500000" min="0"required>
+
+                </div>
+
+                <div class="grupo-campo">
+
+                    <label for="salario2">Segundo salario (COP)</label>
+                    <input type="number" id="salario2" placeholder="Ejemplo: 3200000" min="0"required>
+
+                </div>
+
+                <div class="grupo-campo">
+
+                    <label for="salario3">Tercer salario (COP)</label>
+                    <input type="number" id="salario3" placeholder="Ejemplo: 3800000" min="0" required>
+
+                </div>
+
+                <button type="submit" id="btnGuardar">GUARDAR CLIENTE</button>
+
+            </form>
+
+            <!-- RESULTADO DE LA EVALUACION -->
+            <div id="resultado" class="resultado">
+
+                <h3>Resultado de la evaluación</h3>
+
+                <p id="promedio"></p>
+
+                <p id="estadoPrestamo"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../JS/prestamos.js"></script>
+
+</body>
+</html>

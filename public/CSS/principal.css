@@ -1,0 +1,282 @@
+/* CONFIGURACION GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #101713;
+    min-height: 100vh;
+    color: white;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    background: linear-gradient(145deg, #164d37, #102b20);
+    padding: 25px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.encabezado h1 {
+    color: #49df91;
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+.encabezado p {
+    color: #d0e4d8;
+    font-size: 14px;
+}
+
+/* NAVEGACION */
+.navegacion {
+    display: flex;
+    background-color: #18231d;
+    padding: 0 35px;
+    border-bottom: 1px solid #34483b;
+}
+
+.btn-tab {
+    padding: 18px 25px;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    color: #aab8ae;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-tab:hover {
+    color: #49df91;
+}
+
+.btn-tab.activo {
+    color: #49df91;
+    border-bottom-color: #49df91;
+}
+
+/* CONTENIDO PRINCIPAL */
+.contenido {
+    width: 100%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+.seccion-tab {
+    display: none;
+    background-color: #18231d;
+    border: 1px solid #34483b;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.seccion-tab.activa {
+    display: block;
+}
+
+.seccion-tab h2 {
+    color: #49df91;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.introduccion {
+    color: #c2d1c7;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* MISION Y VISION */
+.contenedor-mision-vision {
+    display: flex;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.tarjeta {
+    flex: 1;
+    background-color: #101a14;
+    border: 1px solid #34483b;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.tarjeta h3 {
+    color: #49df91;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.tarjeta p {
+    color: #c2d1c7;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* VIDEO CORPORATIVO */
+.contenedor-video {
+    margin-top: 30px;
+    padding: 25px;
+    text-align: center;
+    background-color: #101a14;
+    border-radius: 10px;
+}
+
+.contenedor-video h3 {
+    color: #49df91;
+    margin-bottom: 12px;
+}
+
+.contenedor-video p {
+    color: #aab8ae;
+    margin-bottom: 22px;
+}
+
+.btn-video {
+    display: inline-block;
+    padding: 13px 22px;
+    background-color: #28bd75;
+    color: #071a10;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.btn-video:hover {
+    background-color: #49df91;
+    transform: translateY(-2px);
+}
+
+/* FORMULARIO DE CLIENTES */
+#formCliente {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.grupo-campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-campo label {
+    color: #dce8df;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.grupo-campo input {
+    padding: 13px;
+    border: 1px solid #34483b;
+    border-radius: 7px;
+    background-color: #101a14;
+    color: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.grupo-campo input:focus {
+    border-color: #49df91;
+}
+
+.grupo-campo input::placeholder {
+    color: #718078;
+}
+
+/* TITULO DE SALARIOS */
+.titulo-salarios {
+    grid-column: 1 / -1;
+    color: #49df91;
+    margin-top: 10px;
+}
+
+/* BOTON GUARDAR */
+#btnGuardar {
+    grid-column: 1 / -1;
+    padding: 15px;
+    background-color: #28bd75;
+    border: none;
+    border-radius: 7px;
+    color: #071a10;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btnGuardar:hover {
+    background-color: #49df91;
+    transform: translateY(-2px);
+}
+
+/* RESULTADO DEL PRESTAMO */
+.resultado {
+    display: none;
+    margin-top: 30px;
+    padding: 22px;
+    background-color: #101a14;
+    border: 1px solid #34483b;
+    border-radius: 10px;
+}
+
+.resultado h3 {
+    color: #49df91;
+    margin-bottom: 15px;
+}
+
+.resultado p {
+    color: #dce8df;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+
+    .encabezado {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        padding: 25px;
+    }
+
+    .navegacion {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .btn-tab {
+        width: 100%;
+        text-align: center;
+    }
+
+    .contenido {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    .seccion-tab {
+        padding: 22px;
+    }
+
+    .contenedor-mision-vision {
+        flex-direction: column;
+    }
+
+    #formCliente {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-salarios,
+    #btnGuardar {
+        grid-column: 1;
+    }
+}
