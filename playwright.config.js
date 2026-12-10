@@ -11,7 +11,7 @@ module.exports = defineConfig({
         baseURL: "http://127.0.0.1:3000",
 
         launchOptions: {
-            slowMo: 700
+            slowMo: 1500
         }
     },
 
