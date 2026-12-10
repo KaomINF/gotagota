@@ -8,7 +8,11 @@ module.exports = defineConfig({
     // MOSTRAR EL NAVEGADOR DURANTE LAS PRUEBAS
     use: {
         headless: false,
-        baseURL: "http://127.0.0.1:3000"
+        baseURL: "http://127.0.0.1:3000",
+
+        launchOptions: {
+            slowMo: 700
+        }
     },
 
     // INICIAR EL SERVIDOR AUTOMATICAMENTE
